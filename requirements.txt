@@ -1,0 +1,6 @@
+opencv-python
+mediapipe==0.10.35
+numpy
+scikit-learn
+Pillow
+customtkinter
